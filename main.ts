@@ -1,13 +1,13 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const recipe = `Midnight Ember Toast
-Start: 1 thick slice sourdough.
-You need: 1 Tbsp soft salted butter, 2 tsp brown sugar, 1/4 tsp cinnamon, 1/4 tsp chili flakes.
-1) Toast sourdough until deep golden, edges crisp.
-2) While piping hot, spread butter edge to edge so it melts into every pore.
-3) Stir sugar, cinnamon and chili; shower over the butter, press lightly.
-4) Toast 20-30 seconds on low, until the sugar glistens into a thin amber shell.
-Eat at once: shattering caramel, molten butter, warm cinnamon, then a slow chili glow. Sweet, salty, fiery — three minutes, one slice.`;
+const recipe = `Midnight Gochujang Corn-Cheese Toast
+Start: 1 thick slice milk bread.
+You need: 1 Tbsp butter, 1 Tbsp gochujang, 3 Tbsp canned corn (drained), 1/3 cup shredded mozzarella.
+1) Toast bread 2 min until golden, edges crisp.
+2) Melt butter in a hot pan 30 sec; stir in gochujang until glossy and brick-red.
+3) Add corn, toss 30 sec until it pops and shines.
+4) Pile corn on toast, blanket with mozzarella; cover 60-90 sec until cheese bubbles into lace.
+Eat at once: shattering crust, sweet corn bursts, molten cheese pull, then slow gochujang heat. Salty, sweet, fiery 2am comfort.`;
 
 if (recipe.trim().length === 0) {
   throw new Error("entry must not be only whitespace");
